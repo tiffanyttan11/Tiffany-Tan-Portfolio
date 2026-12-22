@@ -10,7 +10,7 @@
   --bg: #ffffff;
 
   --sans: 'Manrope', system-ui, sans-serif;
-  --serif: 'Source Serif 4', 'Source Serif Pro', Georgia, serif;
+  --serif: 'Manrope', system-ui, sans-serif;   /* all type is Manrope now */
 
   --pad-left: 5.1vw;    /* space left of the name and images */
   --gap-rail: 5.7vw;    /* space between images and the vertical line */
@@ -128,7 +128,7 @@ img { display: block; width: 100%; }
 
 .bio em {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 600;
 }
 
@@ -178,7 +178,7 @@ img { display: block; width: 100%; }
 
 .stat-value {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 600;
   font-size: 1.75rem;
   line-height: 1.2;
@@ -369,7 +369,7 @@ img { display: block; width: 100%; }
 }
 .about-statement em {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 600;
 }
 
