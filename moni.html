@@ -6,152 +6,111 @@
 <title>Moni — Tiffany Tan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css">
-<link rel="stylesheet" href="project.css">
-<link rel="stylesheet" href="project-nav.css">
-<style>
-  /* When a sidebar link is clicked, stop the image a little below the top bar */
-  .img-bleed[id] { scroll-margin-top: 80px; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="project-page.css">
 </head>
-<body>
+<body class="project-page">
 
-<!-- NAME (top left, same as the main pages) -->
-<header class="pj-top">
-  <a href="index.html" class="pj-name">Tiffany Tan</a>
-</header>
+<div class="page">
 
-<!-- RIGHT SIDE: work > this page's sections > extras, about -->
-<div class="pj-rail" role="navigation" aria-label="Main">
-  <div class="pj-current">
-    <a href="work-new.html" class="pj-link" aria-current="page">work</a>
-    <div class="pj-sections">
-      <a href="#overview" class="active">Overview</a>
-      <a href="#research">Research</a>
-      <a href="#define">Define</a>
-      <a href="#ideation">Ideation</a>
-      <a href="#solution">Solution</a>
+  <!-- LEFT: name + project images and text -->
+  <main class="main">
+
+    <header class="site-header">
+      <a href="index.html" class="site-name">Tiffany Tan</a>
+    </header>
+
+    <article class="case">
+
+      <!-- FIRST IMAGE + one-line description -->
+      <div class="img-bleed"><img src="moni_0.png" alt="Moni image 1" width="5922" height="3309"></div>
+      <p class="pj-intro">Cat Tree designed for owner and pets.</p>
+
+      <div class="img-bleed">
+        <img src="moni_1.png" alt="Moni image 2" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <!-- RESEARCH -->
+      <div class="img-bleed" id="research">
+        <img src="moni_2.png" alt="Moni image 3" width="3810" height="1566" loading="lazy">
+      </div>
+
+      <!-- DEFINE -->
+      <div class="img-bleed">
+        <img src="moni_3.png" alt="Moni image 4" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <!-- IDEATION -->
+      <div class="img-bleed">
+        <img src="moni_4.png" alt="Moni image 5" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <div class="img-bleed" id="define">
+        <img src="moni_5.png" alt="Moni image 6" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+        <img src="moni_6.png" alt="Moni image 7" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <!-- SOLUTION -->
+      <div class="img-bleed" id="ideation">
+        <img src="moni_6.1.png" alt="Moni image 8" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <div class="img-bleed-two">
+        <img src="moni_7.png" alt="Moni image 9" width="5922" height="3309" loading="lazy">
+          <img src="moni_8.png" alt="Moni image 10" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <div class="img-bleed" id="solution">
+        <img src="moni_9.png" alt="Moni image 11" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+        <img src="moni_10.png" alt="Moni image 12" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+        <img src="moni_11.png" alt="Moni image 13" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <div class="img-bleed" id="takeaways">
+        <img src="moni_12.png" alt="Moni image 14" width="5922" height="3309" loading="lazy">
+      </div>
+
+      <!-- MORE PROJECTS: each image links to another project -->
+      <div class="pj-more">
+        <a href="umi.html"><img src="Umi.png" alt="Umi, a home indoor camera" width="5760" height="3240" loading="lazy"></a>
+        <a href="here.html"><img src="here_intro.jpg" alt="Here Wearable, a screenless audio device" width="5106" height="3168" loading="lazy"></a>
+        <a href="kfi.html"><img src="kfi_teaserimg.png" alt="KFI Studios furniture project" width="5931" height="3188" loading="lazy"></a>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- RIGHT: line, title, project info, navigation (stays in place while scrolling) -->
+  <aside class="rail">
+    <div class="rail-inner">
+      <div class="pj-info">
+        <h1 class="pj-title">Moni</h1>
+        <ul class="pj-meta">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>3 weeks, Spring 2025</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><span>Figma, Illustrator, Solidworks, Keyshot</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Solo</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>Research, Ideation, Prototyping, Presentation Graphics</span></li>
+        </ul>
+      </div>
+      <nav class="site-nav" aria-label="Main">
+        <a href="work-new.html" aria-current="page">work</a>
+        <a href="extras.html">extras</a>
+        <a href="about-new.html">about</a>
+      </nav>
     </div>
-  </div>
-  <a href="extras.html" class="pj-link">extras</a>
-  <a href="about-new.html" class="pj-link">about</a>
+  </aside>
+
 </div>
-
-<!-- HERO -->
-<div class="project-hero">
-  <h1 class="project-hero-title">Moni</h1>
-  <p class="project-hero-sub">Cat Tree designed for owner and pets.</p>
-
-  <div class="project-meta-block">
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      <span>3 weeks, Spring 2025</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
-      <span>Figma, Illustrator, Solidworks, Keyshot</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      <span>Solo</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-      <span>Research, Ideation, Prototyping, Presentation Graphics</span>
-    </div>
-  </div>
-</div>
-
-
-<!-- OVERVIEW -->
-<div class="img-bleed" id="overview">
-  <img src="moni_0.png" alt="Moni image 1">
-</div>
-
-<div class="img-bleed">
-  <img src="moni_1.png" alt="Moni image 2">
-</div>
-
-<!-- RESEARCH -->
-<div class="img-bleed" id="research">
-  <img src="moni_2.png" alt="Moni image 3">
-</div>
-  
-<!-- DEFINE -->
-<div class="img-bleed">
-  <img src="moni_3.png" alt="Moni image 4">
-</div>
-
-<!-- IDEATION -->
-<div class="img-bleed">
-  <img src="moni_4.png" alt="Moni image 5">
-</div>
-
-<div class="img-bleed" id="define">
-  <img src="moni_5.png" alt="Moni image 6">
-</div>
-
-<div class="img-bleed">
-  <img src="moni_6.png" alt="Moni image 7">
-</div>
-  
-<!-- SOLUTION -->
-<div class="img-bleed" id="ideation">
-  <img src="moni_6.1.png" alt="Moni image 8">
-</div>
-
-<div class="img-bleed-two">
-  <img src="moni_7.png" alt="Moni image 9">
-    <img src="moni_8.png" alt="Moni image 10">
-</div>
-
-<div class="img-bleed" id="solution">
-  <img src="moni_9.png" alt="Moni image 11">
-</div>
-
-<div class="img-bleed">
-  <img src="moni_10.png" alt="Moni image 12">
-</div>
-
-<div class="img-bleed">
-  <img src="moni_11.png" alt="Moni image 13">
-</div>
-
-<div class="img-bleed" id="takeaways">
-  <img src="moni_12.png" alt="Moni image 14">
-</div>
-
-<!-- PROJECT NAV -->
-<div class="project-nav">
-  <a href="ux.html" class="project-nav-back">← My Med</a>
-  <a href="here.html" class="project-nav-next">here →</a>
-</div>
-
-<footer>
-  <span>Tiffany Tan — Industrial Design</span>
-  <span>© 2026</span>
-</footer>
-
-<script src="shared.js"></script>
-<script>
-  /* Highlights the sidebar link for the section currently on screen */
-  const sections = document.querySelectorAll('.img-bleed[id]');
-  const navLinks = document.querySelectorAll('.pj-sections a');
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinks.forEach(a => a.classList.remove('active'));
-        const id = entry.target.getAttribute('id');
-        const active = document.querySelector('.pj-sections a[href="#' + id + '"]');
-        if (active) active.classList.add('active');
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '-80px 0px -50% 0px' });
-
-  sections.forEach(s => observer.observe(s));
-</script>
 
 </body>
 </html>
