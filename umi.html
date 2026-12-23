@@ -7,146 +7,123 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css">
-<link rel="stylesheet" href="project.css">
-<link rel="stylesheet" href="project-nav.css">
-<style>
-  .img-bleed img { display: block; width: 100%; }
-
-  /* Grey box shown until an image file with that name is uploaded */
-  .img-missing {
-    display: flex;
-    align-items: flex-end;
-    aspect-ratio: 16 / 9;
-    padding: 1.2rem 5.1vw;
-    margin-bottom: 4px;
-    background: #e9e8e5;
-    color: #8d8b86;
-    font-size: 0.8rem;
-  }
-  .pj-more .img-missing { height: 100%; margin: 0; padding: 0.6rem; font-size: 0.7rem; }
-</style>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="project-page.css">
 </head>
-<body>
+<body class="project-page">
 
-<!-- NAME (top left, same as the main pages) -->
-<header class="pj-top">
-  <a href="index.html" class="pj-name">Tiffany Tan</a>
-</header>
+<div class="page">
 
-<!-- RIGHT SIDE: work > this page's sections > extras, about -->
-<div class="pj-rail" role="navigation" aria-label="Main">
-  <div class="pj-current">
-    <a href="work-new.html" class="pj-link" aria-current="page">work</a>
-    <div class="pj-sections">
-      <a href="#overview" class="active">Overview</a>
-      <a href="#research">Research</a>
-      <a href="#define">Define</a>
-      <a href="#ideation">Ideation</a>
-      <a href="#cmf">CMF</a>
-      <a href="#solution">Solution</a>
+  <!-- LEFT: name + project images and text -->
+  <main class="main">
+
+    <header class="site-header">
+      <a href="index.html" class="site-name">Tiffany Tan</a>
+    </header>
+
+    <article class="case">
+
+      <!-- FIRST IMAGE + one-line description -->
+      <div class="img-bleed"><img src="Umi.png" alt="Umi indoor camera" width="5760" height="3240"></div>
+      <p class="pj-intro">A home indoor camera that gives the person being watched a say. Umi means “you and me.”</p>
+
+      <div class="img-bleed"><img src="Um22.png" alt="Umi indoor camera" width="5760" height="3240" loading="lazy"></div>
+
+      <!-- OVERVIEW -->
+      <div class="section-block" id="overview">
+        <p class="section-label">Overview</p>
+        <p class="challenge-statement">Indoor cameras are built for the person watching. <em>What about the person being watched?</em></p>
+        <div class="section-body">
+          <p>We both grew up under a parent's or grandparent's indoor camera and disliked it. Umi rethinks that relationship around trust instead of one-sided surveillance.</p>
+          <p><strong>My role:</strong> research, key insights and problem definition, user, market and consumer needs, ideation sketching, CMF, all renders, graphics and digital layout.</p>
+          <p><strong>Luke's role:</strong> early research, some sketching, and most of the prototyping.</p>
+        </div>
+      </div>
+
+      <!-- RESEARCH -->
+      <div class="section-block" id="research">
+        <p class="section-label">Research</p>
+        <h2 class="section-title">Understanding users and the market</h2>
+        <div class="section-body">
+          <p>Researched the market, consumer needs, and both sides of the camera: the watcher and the watched.</p>
+        </div>
+      </div>
+      <div class="img-bleed"><img src="umi_research.jpg" alt="User research" loading="lazy"></div>
+      <div class="img-bleed"><img src="umi_market.jpg" alt="Market research" loading="lazy"></div>
+
+      <!-- DEFINE -->
+      <div class="section-block" id="define">
+        <p class="section-label">Define</p>
+        <h2 class="section-title">From watching to mutual trust</h2>
+        <div class="section-body">
+          <p>Umi offers an alternative to the doubtful helicopter parent: parent and child on equal ground, with room for the child to choose and learn.</p>
+        </div>
+      </div>
+      <div class="img-bleed"><img src="umi_insights.jpg" alt="Key insights" loading="lazy"></div>
+      <div class="img-bleed"><img src="umi_users.jpg" alt="User profiles" loading="lazy"></div>
+
+      <!-- IDEATION -->
+      <div class="section-block" id="ideation">
+        <p class="section-label">Ideation</p>
+        <h2 class="section-title">Exploring form and interaction</h2>
+        <div class="section-body">
+          <p>Sketching led to a rounded vessel with a tilting lid that opens and closes over the camera's face.</p>
+        </div>
+      </div>
+      <div class="img-bleed"><img src="Skt.png" alt="Umi ideation sketches" width="2440" height="1842" loading="lazy"></div>
+      <div class="img-bleed"><img src="umi_prototype.jpg" alt="Prototypes" loading="lazy"></div>
+
+      <!-- CMF -->
+      <div class="section-block" id="cmf">
+        <p class="section-label">CMF</p>
+        <h2 class="section-title">Color, material and finish</h2>
+      </div>
+      <div class="img-bleed"><img src="umi_cmf.jpg" alt="Color, material and finish" loading="lazy"></div>
+
+      <!-- SOLUTION -->
+      <div class="section-block" id="solution">
+        <p class="section-label">Solution</p>
+        <h2 class="section-title">This is Umi</h2>
+        <div class="section-body">
+          <p>The child closes the lid to take private time. During scheduled times, such as homework, the parent can override it, and the child gets a 30-second heads-up before the lid opens.</p>
+        </div>
+      </div>
+      <div class="img-bleed"><img src="Um3.png" alt="Tap the lid to open or close Umi" width="5760" height="3240" loading="lazy"></div>
+      <div class="img-bleed"><img src="Um4.png" alt="Parent app overriding camera rest during homework time" width="5760" height="3240" loading="lazy"></div>
+      <div class="img-bleed"><img src="Um5.png" alt="A bell gives a 30 second heads-up before the lid reopens" width="5760" height="3240" loading="lazy"></div>
+      <div class="img-bleed"><img src="Um6.png" alt="Storyboard of Sarah and Tyler using Umi" width="5760" height="3240" loading="lazy"></div>
+
+      <!-- MORE PROJECTS: each image links to another project -->
+      <div class="pj-more">
+        <a href="here.html"><img src="here_intro.jpg" alt="Here Wearable, a screenless audio device" width="5106" height="3168" loading="lazy"></a>
+        <a href="kfi.html"><img src="kfi_teaserimg.png" alt="KFI Studios furniture project" width="5931" height="3188" loading="lazy"></a>
+        <a href="ux.html"><img src="my_hook2.jpg" alt="My Med App" width="5760" height="3240" loading="lazy"></a>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- RIGHT: line, title, project info, navigation (stays in place while scrolling) -->
+  <aside class="rail">
+    <div class="rail-inner">
+      <div class="pj-info">
+        <h1 class="pj-title">Umi</h1>
+        <ul class="pj-meta">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>15 weeks, Fall 2026</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Partner project</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>Research, Ideation, CMF, Rendering, Graphics</span></li>
+        </ul>
+      </div>
+      <nav class="site-nav" aria-label="Main">
+        <a href="work-new.html" aria-current="page">work</a>
+        <a href="extras.html">extras</a>
+        <a href="about-new.html">about</a>
+      </nav>
     </div>
-  </div>
-  <a href="extras.html" class="pj-link">extras</a>
-  <a href="about-new.html" class="pj-link">about</a>
+  </aside>
+
 </div>
 
-<!-- HERO -->
-<div class="project-hero">
-  <h1 class="project-hero-title">Umi</h1>
-  <p class="project-hero-sub">A home indoor camera that gives the person being watched a say. Umi means “you and me.”</p>
-
-  <div class="project-meta-block">
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      <span>15 weeks, Fall 2026</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      <span>Partner project</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-      <span>Research, Ideation, CMF, Rendering, Graphics</span>
-    </div>
-  </div>
-</div>
-
-<div class="img-bleed"><img src="Umi.png" alt="Umi indoor camera"></div>
-<div class="img-bleed"><img src="Um2.png" alt="Umi indoor camera"></div>
-
-<!-- OVERVIEW -->
-<div class="section-block" id="overview">
-  <p class="section-label">Overview</p>
-  <p class="challenge-statement">Indoor cameras are built for the person watching. <em>What about the person being watched?</em></p>
-  <div class="section-body">
-    <p>We both grew up under a parent's or grandparent's indoor camera and disliked it. Umi rethinks that relationship around trust instead of one-sided surveillance.</p>
-    <p><strong>My role:</strong> research, key insights and problem definition, user, market and consumer needs, ideation sketching, CMF, all renders, graphics and digital layout.</p>
-    <p><strong>Luke's role:</strong> early research, some sketching, and most of the prototyping.</p>
-  </div>
-</div>
-
-<!-- RESEARCH -->
-<div class="section-block" id="research">
-  <p class="section-label">Research</p>
-  <h2 class="section-title">Understanding users and the market</h2>
-  <div class="section-body">
-    <p>Researched the market, consumer needs, and both sides of the camera: the watcher and the watched.</p>
-  </div>
-</div>
-<div class="img-bleed"><img src="umi_research.jpg" alt="User research"></div>
-<div class="img-bleed"><img src="umi_market.jpg" alt="Market research"></div>
-
-<!-- DEFINE -->
-<div class="section-block" id="define">
-  <p class="section-label">Define</p>
-  <h2 class="section-title">From watching to mutual trust</h2>
-  <div class="section-body">
-    <p>Umi offers an alternative to the doubtful helicopter parent: parent and child on equal ground, with room for the child to choose and learn.</p>
-  </div>
-</div>
-<div class="img-bleed"><img src="umi_insights.jpg" alt="Key insights"></div>
-<div class="img-bleed"><img src="umi_users.jpg" alt="User profiles"></div>
-
-<!-- IDEATION -->
-<div class="section-block" id="ideation">
-  <p class="section-label">Ideation</p>
-  <h2 class="section-title">Exploring form and interaction</h2>
-  <div class="section-body">
-    <p>Sketching led to a rounded vessel with a tilting lid that opens and closes over the camera's face.</p>
-  </div>
-</div>
-<div class="img-bleed"><img src="Skt.png" alt="Umi ideation sketches"></div>
-<div class="img-bleed"><img src="umi_prototype.jpg" alt="Prototypes"></div>
-
-<!-- CMF -->
-<div class="section-block" id="cmf">
-  <p class="section-label">CMF</p>
-  <h2 class="section-title">Color, material and finish</h2>
-</div>
-<div class="img-bleed"><img src="umi_cmf.jpg" alt="Color, material and finish"></div>
-
-<!-- SOLUTION -->
-<div class="section-block" id="solution">
-  <p class="section-label">Solution</p>
-  <h2 class="section-title">This is Umi</h2>
-  <div class="section-body">
-    <p>The child closes the lid to take private time. During scheduled times, such as homework, the parent can override it, and the child gets a 30-second heads-up before the lid opens.</p>
-  </div>
-</div>
-<div class="img-bleed"><img src="umi_render.jpg" alt="Umi render"></div>
-<div class="img-bleed"><img src="umi_lid.jpg" alt="Lid open and closed"></div>
-<div class="img-bleed"><img src="umi_app.jpg" alt="Parent override screen"></div>
-<div class="img-bleed"><img src="umi_context.jpg" alt="Umi at home"></div>
-
-<!-- MORE PROJECTS: each image links to another project -->
-<div class="pj-more">
-  <a href="here.html"><img src="here_intro.jpg" alt="Here Wearable, a screenless audio device"></a>
-  <a href="kfi.html"><img src="kfi_teaserimg.png" alt="KFI Studios furniture project"></a>
-  <a href="ux.html"><img src="my_hook2.jpg" alt="My Med App"></a>
-</div>
-
-<script src="shared.js"></script>
 <script>
   /* Any image not uploaded yet shows as a grey box with its file name */
   function showPlaceholder(img) {
@@ -156,25 +133,12 @@
     box.textContent = img.getAttribute('src');
     img.parentNode.replaceChild(box, img);
   }
-  document.querySelectorAll('.img-bleed img, .pj-more img').forEach(function (img) {
-    if (img.complete && !img.naturalWidth) showPlaceholder(img);
+  document.querySelectorAll('.case .img-bleed img').forEach(function (img) {
+    if (img.complete && !img.naturalWidth && img.currentSrc) showPlaceholder(img);
     else img.addEventListener('error', function () { showPlaceholder(img); });
   });
-
-  /* Highlights the section currently on screen */
-  const sections = document.querySelectorAll('.section-block[id]');
-  const navLinks = document.querySelectorAll('.pj-sections a');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinks.forEach(a => a.classList.remove('active'));
-        const active = document.querySelector('.pj-sections a[href="#' + entry.target.id + '"]');
-        if (active) active.classList.add('active');
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '-80px 0px -50% 0px' });
-  sections.forEach(s => observer.observe(s));
 </script>
+
 </body>
 </html>
 
