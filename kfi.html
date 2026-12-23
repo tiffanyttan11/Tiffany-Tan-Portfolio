@@ -6,64 +6,60 @@
 <title>KFI Studios — Tiffany Tan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css">
-<link rel="stylesheet" href="project.css">
-<link rel="stylesheet" href="project-nav.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="project-page.css">
 </head>
-<body>
+<body class="project-page">
 
-<!-- NAME (top left, same as the main pages) -->
-<header class="pj-top">
-  <a href="index.html" class="pj-name">Tiffany Tan</a>
-</header>
+<div class="page">
 
-<!-- RIGHT SIDE: work > this page's sections > extras, about -->
-<div class="pj-rail" role="navigation" aria-label="Main">
-  <div class="pj-current">
-    <a href="work-new.html" class="pj-link" aria-current="page">work</a>
-  </div>
-  <a href="extras.html" class="pj-link">extras</a>
-  <a href="about-new.html" class="pj-link">about</a>
+  <!-- LEFT: name + project images and text -->
+  <main class="main">
+
+    <header class="site-header">
+      <a href="index.html" class="site-name">Tiffany Tan</a>
+    </header>
+
+    <article class="case">
+
+      <!-- FIRST IMAGE + one-line description -->
+      <div class="img-bleed"><img src="KFI.jpg" alt="KFI Studios — cover" width="5922" height="3309"></div>
+      <p class="pj-intro">Selected for production out of an entire studio class. Now collaborating with KFI on DFM refinements.</p>
+
+
+
+      <!-- MORE PROJECTS: each image links to another project -->
+      <div class="pj-more">
+        <a href="umi.html"><img src="Umi.png" alt="Umi, a home indoor camera" width="5760" height="3240" loading="lazy"></a>
+        <a href="ux.html"><img src="my_hook2.jpg" alt="My Med App" width="5760" height="3240" loading="lazy"></a>
+        <a href="moni.html"><img src="teasetease.png" alt="Moni cat tree" width="12171" height="4983" loading="lazy"></a>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- RIGHT: line, title, project info, navigation (stays in place while scrolling) -->
+  <aside class="rail">
+    <div class="rail-inner">
+      <div class="pj-info">
+        <h1 class="pj-title" style="--title-size: 3vw">KFI Studios</h1>
+        <ul class="pj-meta">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Status: Ongoing</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><span>Figma, Solidworks, Keyshot</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Team of 3</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>Research, Ideation, DFM Refinements</span></li>
+        </ul>
+      </div>
+      <nav class="site-nav" aria-label="Main">
+        <a href="work-new.html" aria-current="page">work</a>
+        <a href="extras.html">extras</a>
+        <a href="about-new.html">about</a>
+      </nav>
+    </div>
+  </aside>
+
 </div>
 
-<!-- HERO -->
-<div class="project-hero reveal">
-  <h1 class="project-hero-title">KFI Studios</h1>
-  <p class="project-hero-sub">Selected for production out of an entire studio class. Now collaborating with KFI on DFM refinements.</p>
-  <div class="project-meta-block">
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      <span>Status: Ongoing</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
-      <span> Figma, Solidworks, Keyshot</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      <span>Team of 3</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-      <span>Research, Ideation, DFM Refinements</span>
-    </div>
-  </div>
-</div>
-
-<!-- COVER IMAGE — full bleed -->
-<div class="img-bleed">
-  <img src="KFI.jpg" alt="KFI Studios — cover">
-</div>
-
-<!-- MORE PROJECTS: each image links to another project -->
-<div class="pj-more">
-  <a href="here.html"><img src="here_intro.jpg" alt="Here Wearable, a screenless audio device"></a>
-  <a href="ux.html"><img src="my_hook2.jpg" alt="My Med App"></a>
-  <a href="moni.html"><img src="teasetease.png" alt="Moni cat tree"></a>
-</div>
-
-<script src="shared.js"></script>
 </body>
 </html>
-
