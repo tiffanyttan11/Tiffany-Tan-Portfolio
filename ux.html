@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -6,209 +6,180 @@
 <title>My Med — Tiffany Tan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css">
-<link rel="stylesheet" href="project.css">
-<link rel="stylesheet" href="project-nav.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="project-page.css">
 </head>
-<body>
+<body class="project-page">
 
-<!-- NAME (top left, same as the main pages) -->
-<header class="pj-top">
-  <a href="index.html" class="pj-name">Tiffany Tan</a>
-</header>
+<div class="page">
 
-<!-- RIGHT SIDE: work > this page's sections > extras, about -->
-<div class="pj-rail" role="navigation" aria-label="Main">
-  <div class="pj-current">
-    <a href="work-new.html" class="pj-link" aria-current="page">work</a>
-    <div class="pj-sections">
-      <a href="#overview" class="active">Overview</a>
-      <a href="#research">Research</a>
-      <a href="#define">Define</a>
-      <a href="#ideation">Ideation</a>
-      <a href="#solution">Solution</a>
-      <a href="#takeaways">Takeaways</a>
+  <!-- LEFT: name + project images and text -->
+  <main class="main">
+
+    <header class="site-header">
+      <a href="index.html" class="site-name">Tiffany Tan</a>
+    </header>
+
+    <article class="case">
+
+      <!-- FIRST IMAGE + one-line description -->
+      <div class="img-bleed desktop-only"><img src="my_hook2.jpg" alt="My Med App welcome screen on a phone" width="5760" height="3240"></div>
+      <p class="pj-intro">Your travel medication guide, every step of the way.</p>
+
+      <!-- OVERVIEW -->
+      <div class="section-block" id="overview">
+      <p class="section-label">Overview</p>
+      <p class="challenge-statement">
+      Medication regulations vary by country, carrier, and border crossing   and there's <em>no single place to find them.</em>
+      </p>
+      <div class="section-body">
+      <p>Travelers check pharmacists, insurance providers, embassy websites, and Google The information exists, it's just scattered everywhere.</p>
+      <p>We built the guide that doesn't exist yet.</p>
+      </div>
+      </div>
+
+      <div class="img-bleed">
+      <img src="my_brief.jpg" alt="Research brief" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+      <img src="my_scope.jpg" alt="Research scope" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <!-- DEFINE -->
+      <div class="section-block" id="define">
+      <p class="section-label">Define</p>
+      <h2 class="section-title">Understanding current situation</h2>
+      <div class="section-body">
+      <p>Started with researching, analyzing current healthcare interface experiences through literature, market analysis, and user interviews.</p>
+      </div>
+      </div>
+
+      <div class="img-bleed">
+      <img src="my_research.jpg" alt="Research collection" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+      <img src="my_market.jpg" alt="Market analysis" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+      <img src="my_userinterview.jpg" alt="User interview" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <!-- RESEARCH -->
+      <div class="section-block" id="research">
+      <p class="section-label">Research</p>
+      <h2 class="section-title">Understanding the problem</h2>
+      <div class="section-body">
+      <p>Spoke to local pharmacists and staff, users on medications to understand their current challenges and needs.</p>
+      </div>
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_problem+insight.jpg" alt="Problem and insight" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <!-- IDEATION -->
+      <div class="section-block" id="ideation">
+        <p class="section-label">Ideation</p>
+        <h2 class="section-title">Exploring directions</h2>
+        <div class="section-body">
+          <p>Narrowed down to key experiences, needs, the user flow when inquiring about traveling with medications.</p>
+        </div>
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_ideation.jpg" alt="Ideation" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_concept.jpg" alt="Concept" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_paper.jpg" alt="Paper prototype" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_usertesting.jpg" alt="User testing" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <!-- SOLUTION -->
+      <div class="section-block" id="solution">
+        <p class="section-label">Solution</p>
+        <h2 class="section-title">This is My Med</h2>
+        <div class="section-body">
+          <p>Your travel guide with medications in one, first!</p>
+        </div>
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_f.jpg" alt="Final design" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed-two">
+        <img src="my_final.jpg" alt="Screen detail" width="5760" height="3240" loading="lazy">
+        <img src="my_final1.jpg" alt="Screen detail" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="section-block">
+        <div class="section-body">
+          <p>After adding your medications, the app will run through updated TSA regulations, and country regulations for you.</p>
+        </div>
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_final2.jpg" alt="Final design in context" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <div class="img-bleed">
+        <img src="my_final3.jpg" alt="Final design in context" width="5760" height="3240" loading="lazy">
+      </div>
+
+      <!-- TAKEAWAYS -->
+      <div class="section-block" id="takeaways">
+        <p class="section-label">Takeaways</p>
+        <h2 class="section-title">What I learned</h2>
+        <div class="section-body">
+          <p>The design process isn't always linear. Throughout there were many times when we would change features, real life constraints, and let go ideas.</p>
+          <p>Balancing the original design function and real world constraint took trial and error. But getting feedback from actual users and their personal experience was extremely helpful especially when it's for them.</p>
+        </div>
+      </div>
+
+      <!-- MORE PROJECTS: each image links to another project -->
+      <div class="pj-more">
+        <a href="umi.html"><img src="Umi.png" alt="Umi, a home indoor camera" width="5760" height="3240" loading="lazy"></a>
+        <a href="moni.html"><img src="teasetease.png" alt="Moni cat tree" width="12171" height="4983" loading="lazy"></a>
+        <a href="here.html"><img src="here_intro.jpg" alt="Here Wearable, a screenless audio device" width="5106" height="3168" loading="lazy"></a>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- RIGHT: line, title, project info, navigation (stays in place while scrolling) -->
+  <aside class="rail">
+    <div class="rail-inner">
+      <div class="pj-info">
+        <h1 class="pj-title">My Med</h1>
+        <ul class="pj-meta">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>12 weeks</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><span>Figma, Photoshop, Keyshot</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Team of 4</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>UX Research, UI Design, Prototyping</span></li>
+        </ul>
+      </div>
+      <nav class="site-nav" aria-label="Main">
+        <a href="work-new.html" aria-current="page">work</a>
+        <a href="extras.html">extras</a>
+        <a href="about-new.html">about</a>
+      </nav>
     </div>
-  </div>
-  <a href="extras.html" class="pj-link">extras</a>
-  <a href="about-new.html" class="pj-link">about</a>
+  </aside>
+
 </div>
 
-<!-- HERO -->
-<div class="project-hero">
-  <h1 class="project-hero-title">My Med</h1>
-  <p class="project-hero-sub">Your travel medication guide, every step of the way.</p>
-
-  <div class="project-meta-block">
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      <span>12 weeks</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
-      <span>Figma, Photoshop, Keyshot</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      <span>Team of 4</span>
-    </div>
-    <div class="meta-row">
-      <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-      <span>UX Research, UI Design, Prototyping</span>
-    </div>
-  </div>
-</div>
-
-<!-- OVERVIEW -->
-<div class="section-block" id="overview">
-<p class="section-label">Overview</p>
-<p class="challenge-statement">
-Medication regulations vary by country, carrier, and border crossing   and there's <em>no single place to find them.</em>
-</p>
-<div class="section-body">
-<p>Travelers check pharmacists, insurance providers, embassy websites, and Google The information exists, it's just scattered everywhere.</p>
-<p>We built the guide that doesn't exist yet.</p>
-</div>
-</div>
-
-<div class="img-bleed">
-<img src="my_brief.jpg" alt="Research brief">
-</div>
-
-<div class="img-bleed">
-<img src="my_scope.jpg" alt="Research scope">
-</div>
-
-<!-- DEFINE -->
-<div class="section-block" id="define">
-<p class="section-label">Define</p>
-<h2 class="section-title">Understanding current situation</h2>
-<div class="section-body">
-<p>Started with researching, analyzing current healthcare interface experiences through literature, market analysis, and user interviews.</p>
-</div>
-</div>
-
-<div class="img-bleed">
-<img src="my_research.jpg" alt="Research collection">
-</div>
-
-<div class="img-bleed">
-<img src="my_market.jpg" alt="Market analysis">
-</div>
-
-<div class="img-bleed">
-<img src="my_userinterview.jpg" alt="User interview">
-</div>
-  
-<!-- RESEARCH -->
-<div class="section-block" id="research">
-<p class="section-label">Research</p>
-<h2 class="section-title">Understanding the problem</h2>
-<div class="section-body">
-<p>Spoke to local pharmacists and staff, users on medications to understand their current challenges and needs.</p>
-</div>
-</div>
-
-<div class="img-bleed">
-  <img src="my_problem+insight.jpg" alt="Problem and insight">
-</div>
-
-<!-- IDEATION -->
-<div class="section-block" id="ideation">
-  <p class="section-label">Ideation</p>
-  <h2 class="section-title">Exploring directions</h2>
-  <div class="section-body">
-    <p>Narrowed down to key experiences, needs, the user flow when inquiring about traveling with medications.</p>
-  </div>
-</div>
-
-<div class="img-bleed">
-  <img src="my_ideation.jpg" alt="Ideation">
-</div>
-
-<div class="img-bleed">
-  <img src="my_concept.jpg" alt="Concept">
-</div>
-
-<div class="img-bleed">
-  <img src="my_paper.jpg" alt="Paper prototype">
-</div>
-
-<div class="img-bleed">
-  <img src="my_usertesting.jpg" alt="User testing">
-</div>
-
-<!-- SOLUTION -->
-<div class="section-block" id="solution">
-  <p class="section-label">Solution</p>
-  <h2 class="section-title">This is My Med</h2>
-  <div class="section-body">
-    <p>Your travel guide with medications in one, first!</p>
-  </div>
-</div>
-
-<div class="img-bleed">
-  <img src="my_f.jpg" alt="Final design">
-</div>
-
-<div class="img-bleed-two">
-  <img src="my_final.jpg" alt="Screen detail">
-  <img src="my_final1.jpg" alt="Screen detail">
-</div>
-
-<div class="section-block">
-  <div class="section-body">
-    <p>After adding your medications, the app will run through updated TSA regulations, and country regulations for you.</p>
-  </div>
-</div>
-
-<div class="img-bleed">
-  <img src="my_final2.jpg" alt="Final design in context">
-</div>
-
-<div class="img-bleed">
-  <img src="my_final3.jpg" alt="Final design in context">
-</div>
-
-<!-- TAKEAWAYS -->
-<div class="section-block" id="takeaways">
-  <p class="section-label">Takeaways</p>
-  <h2 class="section-title">What I learned</h2>
-  <div class="section-body">
-    <p>The design process isn't always linear. Throughout there were many times when we would change features, real life constraints, and let go ideas.</p>
-    <p>Balancing the original design function and real world constraint took trial and error. But getting feedback from actual users and their personal experience was extremely helpful especially when it's for them.</p>
-  </div>
-</div>
-
-<!-- PROJECT NAV -->
-<div class="project-nav">
-  <a href="kfi.html" class="project-nav-back">← Kfi Studios Project</a>
-  <a href="moni.html" class="project-nav-next">Moni →</a>
-</div>
-
-<footer>
-  <span>Tiffany Tan — Industrial Design</span>
-  <span>© 2026</span>
-</footer>
-
-<script src="shared.js"></script>
-<script>
-  const sections = document.querySelectorAll('.section-block[id]');
-  const navLinks = document.querySelectorAll('.pj-sections a');
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinks.forEach(a => a.classList.remove('active'));
-        const id = entry.target.getAttribute('id');
-        const active = document.querySelector('.pj-sections a[href="#' + id + '"]');
-        if (active) active.classList.add('active');
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '-80px 0px -50% 0px' });
-
-  sections.forEach(s => observer.observe(s));
-</script>
 </body>
 </html>
+
