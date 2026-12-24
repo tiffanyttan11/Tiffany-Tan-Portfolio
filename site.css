@@ -69,7 +69,7 @@ img { display: block; width: 100%; }
 .projects {
   display: flex;
   flex-direction: column;
-  gap: 6.8rem;
+  gap: 3.5rem;                     /* space between projects: the next one peeks in at the bottom of the screen */
   padding-bottom: 8rem;
 }
 
@@ -89,11 +89,21 @@ img { display: block; width: 100%; }
 
 .project:hover .project-image img { transform: scale(1.02); }
 
+/* Here: its image fades to white at the top, so this crops in on the lower part */
+@media (min-width: 801px) {
+  .project[href="here.html"] .project-image img {
+    transform: scale(1.14);
+    transform-origin: center bottom;
+    object-position: center bottom;
+  }
+  .project[href="here.html"]:hover .project-image img { transform: scale(1.16); }
+}
+
 .project-caption {
   display: flex;
   flex-wrap: wrap;
   gap: 0.2rem 1.4rem;
-  margin-top: 1.6rem;
+  margin-top: 1rem;
   font-size: 0.95rem;
 }
 
@@ -169,7 +179,7 @@ img { display: block; width: 100%; }
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   border: 1px solid var(--line);
-  padding: 2.2rem 0 7rem;
+  padding: 2.2rem 0;
   background: var(--bg);
 }
 
@@ -193,6 +203,9 @@ img { display: block; width: 100%; }
   line-height: 1.5;
   color: var(--muted);
 }
+
+/* On the home page the email sits right under the accomplishments */
+.stats + .site-footer { padding-top: 2.6rem; }
 
 /* ---------- Extras: album stacks ---------- */
 
@@ -500,6 +513,7 @@ img { display: block; width: 100%; }
   }
 
   .site-footer { padding: 0 1.25rem 2rem; }
+  .stats + .site-footer { padding-top: 1.6rem; }
 
   .about {
     grid-row: 3;
