@@ -65,12 +65,12 @@
 
 .img-bleed + .img-bleed,
 .img-bleed + .img-bleed-two,
-.img-bleed-two + .img-bleed { margin-top: 1.6rem; }      /* gap between images */
+.img-bleed-two + .img-bleed { margin-top: -1px; }        /* images in a row touch (1px overlap hides any white hairline) */
 
 .img-bleed-two {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1.6rem;
+  gap: 0;
 }
 
 /* One-line description under the first image */
